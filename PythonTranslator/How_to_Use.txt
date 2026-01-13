@@ -1,0 +1,31 @@
+# 🌍 Global Clan Translator (Python)
+
+A modern, desktop-based translator designed for multinational gaming clans. 
+Supports automatic detection of Hindi, Indonesian, and 100+ other languages.
+
+## 🛠️ Requirements
+Before running the app, ensure you have Python installed and the following 
+libraries setup in your VS Code environment:
+
+* **customtkinter**: For the modern "Panda" style interface.
+* **deep-translator**: Main engine for Hindi/Indonesian slang.
+* **translate**: Backup engine for high reliability.
+
+## 📥 Installation
+Open your VS Code terminal and run:
+`pip install customtkinter deep-translator translate`
+
+## 🚀 How to Use
+1. **Launch**: Run `Translator.py` from VS Code.
+2. **Input**: Copy the message from Discord/Game Chat.
+3. **Paste**: Paste the text into the top box of the app.
+4. **Action**: Click "Translate" to convert it to English.
+
+## ✨ Features
+* **Auto-Detect**: No need to select a language; it figures it out.
+* **Hinglish Support**: Correctly translates Hindi written in Latin script.
+* **Global Reach**: Handles clan members from Asia, Europe, and the Americas.
+
+## ⚠️ Troubleshooting
+* **Module Missing**: Ensure you are in your `.venv` before running the pip install.
+* **No Result**: If the translation is identical to the input, wait a few seconds and try again (Rate limit).
